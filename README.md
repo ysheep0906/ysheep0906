@@ -1,6 +1,6 @@
 # ☁️ Hi, I'm Shinhee Yang!  
 
-🚀 **Studying Cloud & DevOps Engineer**
+🚀 **Studying Cloud & Infra Engineer**
 
 I'm currently learning about cloud infrastructure.
 I’m especially interested in automating infrastructure and setting up deployment pipelines on AWS.
