@@ -30,6 +30,8 @@ I’m especially interested in automating infrastructure and setting up deployme
 
 ### 🎓 Certification
 🏅 **AWS Certified Solutions Architect – Associate (SAA-C03)**  
+🏅 **Engineer Information Processing (정보처리기사)**
+
 
 <!--
 ---
